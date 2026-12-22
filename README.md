@@ -1,11 +1,12 @@
 
+
 <!-- ===================================================== -->
 <!--                    PROFILE HEADER                     -->
 <!-- ===================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:020024,25:090979,55:4B0082,80:0077B6,100:00D4FF&text=MOHAMMED%20SADIQ%20FARHAN&fontSize=43&fontColor=ffffff&fontAlignY=43&desc=PYTHON%20PROGRAMMER%20%7C%20AIML%20STUDENT%20%7C%20ASPIRING%20DEVELOPER&descSize=15&descAlignY=62&animation=twinkling&stroke=00D4FF&strokeWidth=1"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:020024,25:090979,55:4B0082,80:0077B6,100:00D4FF&text=MOHAMMED%20SADIQ%20FARHAN&fontSize=43&fontColor=ffffff&fontAlignY=43&desc=COMPUTER%20SCIENCE%20ENGINEER%20%7C%20ASPIRING%20DEVELOPER&descSize=15&descAlignY=62&animation=twinkling&stroke=00D4FF&strokeWidth=1"/>
 
 <br/>
 
@@ -21,6 +22,7 @@
 
 ---
 
+
 <!-- ===================================================== -->
 <!--                       ABOUT ME                        -->
 <!-- ===================================================== -->
@@ -28,7 +30,7 @@
 <h2 align="center">👨‍💻 ABOUT ME</h2>
 
 <p align="center">
-<b>Computer Science Engineer | Aspiring Developer</b>
+<b>Python Enthusiast | AIML Student | Aspiring Software Developer</b>
 </p>
 
 Hey there! I'm **Mohammed Sadiq Farhan**, an undergraduate engineering student specializing in Artificial Intelligence and Machine Learning.
