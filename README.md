@@ -64,7 +64,7 @@ I enjoy building practical applications that combine **Python, AI/ML, backend de
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/mohammed-sadiq-b0744435b/">
+<a href="https://www.linkedin.com/in/mohammed-sadiq-farhan-b0744435b/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 &nbsp;
