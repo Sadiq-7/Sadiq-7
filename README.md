@@ -4,22 +4,21 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:020024,25:090979,55:4B0082,80:0077B6,100:00D4FF&text=MOHAMMED%20SADIQ%20FARHAN&fontSize=43&fontColor=ffffff&fontAlignY=43&desc=AIML%20ENGINEERING%20STUDENT%20%7C%20PYTHON%20%26%20AI%20DEVELOPER&descSize=15&descAlignY=62&animation=twinkling&stroke=00D4FF&strokeWidth=1"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:020024,25:090979,55:4B0082,80:0077B6,100:00D4FF&text=MOHAMMED%20SADIQ%20FARHAN&fontSize=43&fontColor=ffffff&fontAlignY=43&desc=COMPUTER%20SCIENCE%20ENGINEER%20%7C%20ASPIRING%20DEVELOPER&descSize=15&descAlignY=62&animation=twinkling&stroke=00D4FF&strokeWidth=1"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=780&lines=Hey+there!+Welcome+to+my+GitHub+%F0%9F%91%8B;Building+with+Python+%26+Backend+Technologies+%F0%9F%90%8D;Exploring+AI%2C+Machine+Learning+%26+RAG+%F0%9F%A4%96;Turning+Ideas+Into+Practical+Projects+%E2%9A%A1;Learn.+Build.+Test.+Improve.+%F0%9F%9A%80" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=750&lines=Hey+there!+Welcome+to+my+GitHub+%F0%9F%91%8B;Python+Programming+Enthusiast+%F0%9F%90%8D;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Turning+Ideas+Into+Real+Projects+%E2%9A%A1;Learn.+Code.+Build.+Repeat.+%F0%9F%9A%80" alt="Typing Animation"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/FOCUS-PYTHON%20%26%20AI-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/INTERESTED_IN-BACKEND%20%26%20GENAI-7B2FF7?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/OPEN_TO-INTERNSHIPS%20%26%20COLLABORATION-00A86B?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/PYTHON-PRIMARY_INTEREST-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/OPEN_TO-LEARNING_%26_COLLABORATION-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
 
 </div>
 
 ---
-
 <!-- ===================================================== -->
 <!--                       ABOUT ME                        -->
 <!-- ===================================================== -->
